@@ -8,6 +8,11 @@
   <img src="https://komarev.com/ghpvc/?username=Nazmussakib247&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/Nazmussakib247?label=Followers&style=for-the-badge&color=0e75b6" alt="Followers" />
 </p>
+<p align="center">
+  <a href="https://nazmussakib.tech/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐%20Visit%20My%20Portfolio-111827?style=for-the-badge" alt="Visit My Portfolio"/>
+  </a>
+</p>
 
 </div>
 
