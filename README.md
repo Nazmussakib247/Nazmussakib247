@@ -2,7 +2,7 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20&text=Nazmus%20Sakib&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=ML%20Engineering%20Intern%20@%20FlyRank%20AI%20%7C%20AI%20Practitioner&descAlignY=56&descSize=18)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=800&color=00C9FF&center=true&vCenter=true&width=500&lines=ML+Engineering+Intern+@+FlyRank+AI+%F0%9F%A4%96;Building+Agentic+AI+Systems+%F0%9F%A7%A0;Python+%7C+PyTorch+%7C+Data+Science+%F0%9F%93%8A;Executing+a+90-Day+AI+Sprint+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=800&color=00C9FF&center=true&vCenter=true&width=500&lines=ML+Engineering+Intern+@+FlyRank+AI+%F0%9F%A4%96;Building+Agentic+AI+Systems+%F0%9F%A7%A0;Python+%7C+PyTorch+%7C+Data+Science+%F0%9F%93%8A)](https://git.io/typing-svg)
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=Nazmussakib247&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
@@ -18,14 +18,34 @@
 
 ---
 
+## ⭐ Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hirelay.netlify.app" target="_blank">
+        <img src="assets/hirelay-thumbnail.jpg" alt="Hirelay" width="100%" />
+      </a>
+      <h3>Hirelay</h3>
+      <p>AI-powered HR recruitment platform: CV parsing, AI candidate matching, interview scheduling and automated job posting.</p>
+      <p>
+        <a href="https://hirelay.netlify.app" target="_blank"><img src="https://img.shields.io/badge/Live%20Demo-00C9FF?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/Nazmussakib247/Hirelay" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+        <a href="https://youtu.be/WhsLKWpdKEA" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
+      </p>
+    </td>
+    <!-- next project goes here as another <td width="50%" valign="top"> ... </td>, two per row -->
+  </tr>
+</table>
+
+---
+
 ## 🚀 Current Role: ML Engineering Intern @ [FlyRank AI](https://flyrank.ai/)
 
 I am currently part of the **July 2026 Cohort** at [FlyRank AI](https://flyrank.ai/), working within the **Machine Learning Track**.
 
 - **The Mission:** Building intelligence layers for the "Autopilot for Organic Growth" engine.
 - **Focus Areas:** Semantic Search, Intent Classification, and Answer Engine Optimization (AEO).
-- **Sprint Progress:** Integrating my **90-day technical sprint** with real-world ML tasks to deliver high-impact insights and models.
-- **Latest Insights:** [Check my LinkedIn for weekly "Building in Public" updates](https://www.linkedin.com/in/nazmussakib247/)
 
 ---
 
