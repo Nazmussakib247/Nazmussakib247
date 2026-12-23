@@ -34,8 +34,20 @@
         <a href="https://youtu.be/WhsLKWpdKEA" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
       </p>
     </td>
-    <!-- next project goes here as another <td width="50%" valign="top"> ... </td>, two per row -->
+    <td width="50%" valign="top">
+      <a href="https://enterprise-nexus-delta.vercel.app" target="_blank">
+        <img src="assets/enterprise-nexus-thumbnail.jpg" alt="Enterprise NeXus" width="100%" />
+      </a>
+      <h3>Enterprise NeXus</h3>
+      <p>Multi-agent AI business automation OS: six AI agents for HR, finance, support, analytics, security and executive briefings in one dashboard.</p>
+      <p>
+        <a href="https://enterprise-nexus-delta.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Live%20Demo-00C9FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/Nazmussakib247/CSE4204-8B-T04-Enterprise-Nexus-Multi-Agent-AI-Business-Automation-OS-with-Security-Intelligence" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+        <a href="https://youtu.be/VXz9r8ys9jY" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
+      </p>
+    </td>
   </tr>
+  <!-- next row: <tr> with two <td width="50%" valign="top"> project cells </tr> -->
 </table>
 
 ---
