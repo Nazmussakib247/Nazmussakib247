@@ -49,6 +49,20 @@
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://bloodbank247.site.je" target="_blank">
+        <img src="assets/rokto-thumbnail.jpg" alt="Rokto" width="100%" />
+      </a>
+      <h3>রক্ত (Rokto)</h3>
+      <p>Blood donor finder for Bangladesh: search donors by blood group and area, post blood requests and sign up as a donor, in Bangla and English across all 64 districts.</p>
+      <p>
+        <a href="https://bloodbank247.site.je" target="_blank"><img src="https://img.shields.io/badge/Live%20Demo-00C9FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/Nazmussakib247/rokto-blood-bank" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+        <a href="https://youtu.be/WhsLKWpdKEA" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
+      </p>
+    </td>
+  </tr>
   <!-- next project: copy one <tr> block above -->
 </table>
 
