@@ -43,7 +43,7 @@
       <h3>Enterprise NeXus</h3>
       <p>Multi-agent AI business automation OS: six AI agents for HR, finance, support, analytics, security and executive briefings in one dashboard.</p>
       <p>
-        <a href="https://enterprise-nexus-delta.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Live%20Demo-00C9FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://enterprise-nexus-delta.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Live%20Demo-00C9FF?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo" /></a>
         <a href="https://github.com/Nazmussakib247/CSE4204-8B-T04-Enterprise-Nexus-Multi-Agent-AI-Business-Automation-OS-with-Security-Intelligence" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
         <a href="https://youtu.be/VXz9r8ys9jY" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
       </p>
@@ -57,7 +57,7 @@
       <h3>রক্ত (Rokto)</h3>
       <p>Blood donor finder for Bangladesh: search donors by blood group and area, post blood requests and sign up as a donor, in Bangla and English across all 64 districts.</p>
       <p>
-        <a href="https://bloodbank247.site.je" target="_blank"><img src="https://img.shields.io/badge/Live%20Demo-00C9FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://bloodbank247.site.je" target="_blank"><img src="https://img.shields.io/badge/Live%20Demo-00C9FF?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo" /></a>
         <a href="https://github.com/Nazmussakib247/rokto-blood-bank" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
         <a href="https://youtu.be/WhsLKWpdKEA" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
       </p>
