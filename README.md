@@ -22,10 +22,12 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="40%" valign="middle">
       <a href="https://hirelay.netlify.app" target="_blank">
         <img src="assets/hirelay-thumbnail.jpg" alt="Hirelay" width="100%" />
       </a>
+    </td>
+    <td width="60%" valign="middle">
       <h3>Hirelay</h3>
       <p>AI-powered HR recruitment platform: CV parsing, AI candidate matching, interview scheduling and automated job posting.</p>
       <p>
@@ -34,10 +36,14 @@
         <a href="https://youtu.be/WhsLKWpdKEA" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
       </p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td width="40%" valign="middle">
       <a href="https://enterprise-nexus-delta.vercel.app" target="_blank">
         <img src="assets/enterprise-nexus-thumbnail.jpg" alt="Enterprise NeXus" width="100%" />
       </a>
+    </td>
+    <td width="60%" valign="middle">
       <h3>Enterprise NeXus</h3>
       <p>Multi-agent AI business automation OS: six AI agents for HR, finance, support, analytics, security and executive briefings in one dashboard.</p>
       <p>
@@ -47,7 +53,7 @@
       </p>
     </td>
   </tr>
-  <!-- next row: <tr> with two <td width="50%" valign="top"> project cells </tr> -->
+  <!-- next project: copy one <tr> block above -->
 </table>
 
 ---
