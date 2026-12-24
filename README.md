@@ -59,7 +59,7 @@
       <p>
         <a href="https://bloodbank247.site.je" target="_blank"><img src="https://img.shields.io/badge/Live%20Demo-00C9FF?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo" /></a>
         <a href="https://github.com/Nazmussakib247/rokto-blood-bank" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
-        <a href="https://youtu.be/WhsLKWpdKEA" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
+        <a href="https://youtu.be/7f5Q9ut7DAU" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
       </p>
     </td>
   </tr>
