@@ -24,7 +24,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://youtu.be/zr3xsmYQeAI" target="_blank">
-        <img src="https://raw.githubusercontent.com/Nazmussakib247/kormi/main/docs/thumbnail.jpg" alt="Kormi demo video" width="100%" />
+        <img src="https://raw.githubusercontent.com/Nazmussakib247/kormi/main/docs/thumbnail.jpg?v=2" alt="Kormi demo video" width="100%" />
       </a>
       <h3>Kormi</h3>
       <p>An IT company run entirely by AI agents: 54 agents across 14 departments do the work, review each other and approve it themselves.</p>
