@@ -23,6 +23,19 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://youtu.be/zr3xsmYQeAI" target="_blank">
+        <img src="https://img.youtube.com/vi/zr3xsmYQeAI/maxresdefault.jpg" alt="Kormi demo video" width="100%" />
+      </a>
+      <h3>Kormi</h3>
+      <p>An IT company run entirely by AI agents: 54 agents across 14 departments do the work, review each other and approve it themselves.</p>
+      <p>
+        <a href="https://github.com/Nazmussakib247/kormi" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+        <a href="https://youtu.be/zr3xsmYQeAI" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://hirelay.netlify.app" target="_blank">
         <img src="assets/hirelay-thumbnail.jpg" alt="Hirelay" width="100%" />
       </a>
