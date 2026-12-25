@@ -84,7 +84,7 @@
       <h3>TeletalkAutoFiller</h3>
       <p>Chrome extension for government job applicants in Bangladesh: save your profile once, then fill a 50+ field Teletalk application form in one click.</p>
       <p>
-        <a href="https://nazmussakib247.github.io/teletalk-autofiller/" target="_blank"><img src="https://img.shields.io/badge/Download-1A7F37?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Download" /></a>
+        <a href="https://nazmussakib247.github.io/teletalk-autofiller/" target="_blank"><img src="https://img.shields.io/badge/Download-1A7F37?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDN2MTJNNi41IDEwTDEyIDE1LjUgMTcuNSAxME00IDIxaDE2Ii8%2BPC9zdmc%2B" alt="Download" /></a>
         <a href="https://github.com/Nazmussakib247/teletalk-autofiller" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
         <a href="https://youtu.be/xirDd5RVkMg" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
       </p>
