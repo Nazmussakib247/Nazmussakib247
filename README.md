@@ -76,6 +76,20 @@
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nazmussakib247.github.io/teletalk-autofiller/" target="_blank">
+        <img src="assets/teletalk-autofiller-thumbnail.jpg" alt="TeletalkAutoFiller" width="100%" />
+      </a>
+      <h3>TeletalkAutoFiller</h3>
+      <p>Chrome extension for government job applicants in Bangladesh: save your profile once, then fill a 50+ field Teletalk application form in one click.</p>
+      <p>
+        <a href="https://nazmussakib247.github.io/teletalk-autofiller/" target="_blank"><img src="https://img.shields.io/badge/Download-1A7F37?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Download" /></a>
+        <a href="https://github.com/Nazmussakib247/teletalk-autofiller" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+        <a href="https://youtu.be/xirDd5RVkMg" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
+      </p>
+    </td>
+  </tr>
   <!-- next project: copy one <tr> block above -->
 </table>
 
