@@ -88,6 +88,19 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://youtu.be/k3ayjuwGhIk" target="_blank">
+        <img src="assets/audio-dna-explorer-thumbnail.jpg" alt="Audio DNA Explorer demo video" width="100%" />
+      </a>
+      <h3>Audio DNA Explorer</h3>
+      <p>Interactive dashboard on how 666,629 Spotify songs sound, how that changed from 2010 to 2023, and what popular songs have in common: mood map, genre DNA, trends, hits and world charts.</p>
+      <p>
+        <a href="https://github.com/Nazmussakib247/audio-dna-explorer" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+        <a href="https://youtu.be/k3ayjuwGhIk" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://hirelay.netlify.app" target="_blank">
         <img src="assets/hirelay-thumbnail.jpg" alt="Hirelay" width="100%" />
       </a>
