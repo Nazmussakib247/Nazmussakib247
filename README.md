@@ -75,6 +75,19 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://youtu.be/de69hJjNHRM" target="_blank">
+        <img src="assets/querymind-thumbnail.jpg" alt="QueryMind demo video" width="100%" />
+      </a>
+      <h3>QueryMind</h3>
+      <p>AI data analyst for SQL databases: ask a question in plain language and get a chart, a short explanation and the exact query behind it. A separate gateway checks every query and runs it read-only.</p>
+      <p>
+        <a href="https://github.com/Nazmussakib247/querymind" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+        <a href="https://youtu.be/de69hJjNHRM" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://hirelay.netlify.app" target="_blank">
         <img src="assets/hirelay-thumbnail.jpg" alt="Hirelay" width="100%" />
       </a>
