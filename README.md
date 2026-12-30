@@ -140,6 +140,19 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://youtu.be/3Z-TcYefPOo" target="_blank">
+        <img src="assets/meeting-intelligence-thumbnail.jpg" alt="Meeting Intelligence demo video" width="100%" />
+      </a>
+      <h3>Meeting Intelligence</h3>
+      <p>Turns a Bangla or English meeting recording into a transcript with speakers, a summary, decisions and a task list. Every item links back to the moment in the audio, and items nobody actually said are dropped.</p>
+      <p>
+        <a href="https://github.com/Nazmussakib247/meeting-intelligence" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+        <a href="https://youtu.be/3Z-TcYefPOo" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://hirelay.netlify.app" target="_blank">
         <img src="assets/hirelay-thumbnail.jpg" alt="Hirelay" width="100%" />
       </a>
