@@ -114,6 +114,19 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://youtu.be/TBFQYx9wN14" target="_blank">
+        <img src="assets/nexora-thumbnail.jpg" alt="Nexora demo video" width="100%" />
+      </a>
+      <h3>Nexora</h3>
+      <p>Billing and management software for internet service providers in Bangladesh: subscribers, bills, bKash and Nagad payments, complaints, field jobs and a customer website, in one Django app.</p>
+      <p>
+        <a href="https://github.com/Nazmussakib247/nexora" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+        <a href="https://youtu.be/TBFQYx9wN14" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://hirelay.netlify.app" target="_blank">
         <img src="assets/hirelay-thumbnail.jpg" alt="Hirelay" width="100%" />
       </a>
