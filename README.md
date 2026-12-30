@@ -49,6 +49,19 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://youtu.be/kjgRAVYHvAc" target="_blank">
+        <img src="assets/newsbot-thumbnail.jpg" alt="Newsbot demo video" width="100%" />
+      </a>
+      <h3>Newsbot</h3>
+      <p>Follows news channels around the world, waits until at least two of them carry the same story, and turns it into a fact-checked photocard ready to post.</p>
+      <p>
+        <a href="https://github.com/Nazmussakib247/newsbot" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+        <a href="https://youtu.be/kjgRAVYHvAc" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://hirelay.netlify.app" target="_blank">
         <img src="assets/hirelay-thumbnail.jpg" alt="Hirelay" width="100%" />
       </a>
