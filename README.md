@@ -101,6 +101,19 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://youtu.be/m3TmWSGA0i0" target="_blank">
+        <img src="assets/olist-retention-thumbnail.jpg" alt="Olist Retention Analytics demo video" width="100%" />
+      </a>
+      <h3>Olist Retention Analytics</h3>
+      <p>Customer retention analysis of about 100,000 marketplace orders: when customers stop buying, which segments are worth marketing money, and what late deliveries do to reviews. SQL and a Streamlit dashboard.</p>
+      <p>
+        <a href="https://github.com/Nazmussakib247/olist-retention-analytics" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+        <a href="https://youtu.be/m3TmWSGA0i0" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://hirelay.netlify.app" target="_blank">
         <img src="assets/hirelay-thumbnail.jpg" alt="Hirelay" width="100%" />
       </a>
