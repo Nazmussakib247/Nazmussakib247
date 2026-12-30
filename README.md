@@ -127,6 +127,19 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://youtu.be/KGtvttCpAW8" target="_blank">
+        <img src="assets/tracepilot-thumbnail.jpg" alt="TracePilot demo video" width="100%" />
+      </a>
+      <h3>TracePilot</h3>
+      <p>AI incident investigator that has to back every claim with a quote from the logs, metrics, code or database. A checker rejects any claim without real evidence, tested on a shop that breaks in ten known ways.</p>
+      <p>
+        <a href="https://github.com/Nazmussakib247/tracepilot" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+        <a href="https://youtu.be/KGtvttCpAW8" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://hirelay.netlify.app" target="_blank">
         <img src="assets/hirelay-thumbnail.jpg" alt="Hirelay" width="100%" />
       </a>
