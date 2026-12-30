@@ -42,6 +42,7 @@
       <h3>Omni OMR</h3>
       <p>MCQ OMR sheet checker for institutions in Bangladesh: take a photo of the answer sheet with a phone and get it marked, no OMR machine needed.</p>
       <p>
+        <a href="https://github.com/Nazmussakib247/omni-omr" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
         <a href="https://youtu.be/T7yXd4DWymg" target="_blank"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video" /></a>
       </p>
     </td>
