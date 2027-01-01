@@ -23,7 +23,7 @@ Final-year CSE student at **NUBT Khulna**, Bangladesh. I build ML and LLM system
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-what-i-build-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/h-what-i-build-light.svg" />
-  <img src="assets/h-what-i-build-light.svg" alt="What I build" width="100%" />
+  <img src="assets/h-what-i-build-light.svg" alt="What I build" width="600" />
 </picture>
 
 <picture>
@@ -35,7 +35,7 @@ Final-year CSE student at **NUBT Khulna**, Bangladesh. I build ML and LLM system
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-flagship-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/h-flagship-light.svg" />
-  <img src="assets/h-flagship-light.svg" alt="Flagship project: Prohori, an LLM firewall" width="100%" />
+  <img src="assets/h-flagship-light.svg" alt="Flagship project: Prohori, an LLM firewall" width="600" />
 </picture>
 
 <picture>
@@ -53,7 +53,7 @@ Final-year CSE student at **NUBT Khulna**, Bangladesh. I build ML and LLM system
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-selected-work-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/h-selected-work-light.svg" />
-  <img src="assets/h-selected-work-light.svg" alt="Selected work" width="100%" />
+  <img src="assets/h-selected-work-light.svg" alt="Selected work" width="600" />
 </picture>
 
 <a href="https://github.com/Nazmussakib247/bangla-document-ai"><img src="assets/bangla-document-ai-thumbnail.jpg" alt="Bangla Document AI reading a khatian" width="100%" /></a>
@@ -149,21 +149,23 @@ Final-year CSE student at **NUBT Khulna**, Bangladesh. I build ML and LLM system
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-more-projects-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/h-more-projects-light.svg" />
-  <img src="assets/h-more-projects-light.svg" alt="More projects" width="100%" />
+  <img src="assets/h-more-projects-light.svg" alt="More projects" width="600" />
 </picture>
 
-<p>16 more projects, grouped by type. Scroll to see them all, or tap a type to jump straight to it.</p>
-
 <p>
-  <a href="#ai-security"><img src="assets/filter-security.svg" alt="AI security" height="38" /></a>
-  <a href="#llms-and-serving"><img src="assets/filter-llm.svg" alt="LLMs, speech and model serving" height="38" /></a>
-  <a href="#data-science"><img src="assets/filter-data.svg" alt="Data science" height="38" /></a>
-  <a href="#products"><img src="assets/filter-product.svg" alt="Products" height="38" /></a>
+  <a href="#ai-security"><img src="https://img.shields.io/badge/AI%20security%20%C2%B7%204-C2410C?style=for-the-badge" alt="AI security" /></a>
+  <a href="#llms-and-serving"><img src="https://img.shields.io/badge/LLMs%20and%20serving%20%C2%B7%204-6D28D9?style=for-the-badge" alt="LLMs and serving" /></a>
+  <a href="#data-science"><img src="https://img.shields.io/badge/Data%20science%20%C2%B7%204-1D4ED8?style=for-the-badge" alt="Data science" /></a>
+  <a href="#products"><img src="https://img.shields.io/badge/Products%20%C2%B7%204-0F766E?style=for-the-badge" alt="Products" /></a>
 </p>
 
 <a id="ai-security"></a>
-<details open>
-<summary><img src="assets/tag-security.svg" alt="AI security" height="22" /> <b>AI security</b>, 4 projects</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-g-security-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/h-g-security-light.svg" />
+  <img src="assets/h-g-security-light.svg" alt="AI security, 4 projects" width="600" />
+</picture>
 
 <a href="https://github.com/Nazmussakib247/porokh"><img src="assets/porokh-thumbnail.jpg" alt="Porokh" width="100%" /></a>
 
@@ -213,11 +215,14 @@ Scam SMS detector for Bangla, Banglish and English that explains why. False alar
 
 <br />
 
-</details>
 
 <a id="llms-and-serving"></a>
-<details open>
-<summary><img src="assets/tag-llm-serving.svg" alt="LLMs and serving" height="22" /> <b>LLMs and serving</b>, 4 projects</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-g-llm-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/h-g-llm-light.svg" />
+  <img src="assets/h-g-llm-light.svg" alt="LLMs and serving, 4 projects" width="600" />
+</picture>
 
 <a href="https://github.com/Nazmussakib247/small-model-serving"><img src="assets/small-model-serving-thumbnail.jpg" alt="Small Model Serving" width="100%" /></a>
 
@@ -267,11 +272,14 @@ Waits until two news channels carry the same story, then turns it into a fact-ch
 
 <br />
 
-</details>
 
 <a id="data-science"></a>
-<details open>
-<summary><img src="assets/tag-data.svg" alt="Data science" height="22" /> <b>Data science</b>, 4 projects</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-g-data-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/h-g-data-light.svg" />
+  <img src="assets/h-g-data-light.svg" alt="Data science, 4 projects" width="600" />
+</picture>
 
 <a href="https://github.com/Nazmussakib247/dengue-early-warning"><img src="assets/dengue-early-warning-thumbnail.jpg" alt="Dengue early warning" width="100%" /></a>
 
@@ -321,11 +329,14 @@ Cohort, RFM and delivery analysis of about 100,000 marketplace orders, with SQL 
 
 <br />
 
-</details>
 
 <a id="products"></a>
-<details open>
-<summary><img src="assets/tag-product.svg" alt="Products" height="22" /> <b>Products</b>, 4 projects</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-g-product-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/h-g-product-light.svg" />
+  <img src="assets/h-g-product-light.svg" alt="Products, 4 projects" width="600" />
+</picture>
 
 <a href="https://youtu.be/T7yXd4DWymg"><img src="assets/omni-omr-thumbnail.jpg" alt="Omni OMR" width="100%" /></a>
 
@@ -375,12 +386,11 @@ Chrome extension that fills a 50+ field government job form in one click.
 
 <br />
 
-</details>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-experience-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/h-experience-light.svg" />
-  <img src="assets/h-experience-light.svg" alt="Experience" width="100%" />
+  <img src="assets/h-experience-light.svg" alt="Experience" width="600" />
 </picture>
 
 | Role | Where | When |
@@ -392,7 +402,7 @@ Chrome extension that fills a 50+ field government job form in one click.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-tools-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/h-tools-light.svg" />
-  <img src="assets/h-tools-light.svg" alt="Tools" width="100%" />
+  <img src="assets/h-tools-light.svg" alt="Tools" width="600" />
 </picture>
 
 <picture>
@@ -404,7 +414,7 @@ Chrome extension that fills a 50+ field government job form in one click.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/h-activity-light.svg" />
-  <img src="assets/h-activity-light.svg" alt="On GitHub" width="100%" />
+  <img src="assets/h-activity-light.svg" alt="On GitHub" width="600" />
 </picture>
 
 <p align="center">
